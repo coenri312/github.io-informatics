@@ -1,23 +1,126 @@
 <!DOCTYPE html>
 <html>
-  <head>
+
+<head>
     <title>Cory's About Me Page</title>
-  </head>
-  <body>
-    <h1> About Me
-  <p>Informatics 101</p>
-  </body>
-</html>
-<h1>Welcome to My Page</h1>
-<h2>About Me</h2>
-<p>Hello! My name is Cory, and I am from Indianapolis. I am a exploratory major at the moment, hoping to get into Informatics. I am interested in things that involve technology.</p>
-<h2>My Hobbies</h2>
-<ol>
-  <li>Listening to music</li>
-  <li>Playing video games</li>
-  <li>Driving around</li>
-</ol>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #14142b, #25245c);
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #c4b5fd;
+            text-align: center;
+            font-size: 45px;
+        }
+
+        h2 {
+            color: #60a5fa;
+            border-bottom: 2px solid #60a5fa;
+            padding-bottom: 8px;
+        }
+
+        p {
+            line-height: 1.7;
+            font-size: 17px;
+        }
+
+        ol {
+            background-color: #292957;
+            padding: 25px 45px;
+            border-radius: 12px;
+        }
+
+        details {
+            background-color: #292957;
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        a {
+            color: #c4b5fd;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #60a5fa;
+        }
+
+        .card {
+            background-color: #292957;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 15px 0;
+        }
+      summary {
+    color: #60a5fa;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px;
+}
+
+      details p {
+    color: white;
+    padding: 10px;
+}
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Welcome to My Page!</h1>
+
+    <div class="card">
+        <h2>About Me</h2>
+
+        <p>
+            Hello! My name is Cory, and I am from Indianapolis.
+            I am an exploratory major right now, hoping to get
+            into Informatics. I am interested in things that
+            involve technology.
+        </p>
+    </div>
+
+    <h2>My Hobbies</h2>
+
+    <div class="card">
+        <ol>
+            <li>Listening to music</li>
+            <li>Playing video games</li>
+            <li>Driving around</li>
+        </ol>
+    </div>
+
+    <div class="card">
+      
+        <summary>A Fun Fact About Me</summary>
 <details>
-  <summary>A Fun Fact About Me</summary>
-  <p>I can play the guitar and bass.</p>
+        <p>I can play the guitar and bass!</p>
 </details>
+        
+    </div>
+
+    <div class="card">
+        <h2>My Interests</h2>
+
+        <p>
+            I enjoy music, technology, and learning about
+            computers. I also enjoy playing video games
+            in my free time.
+        </p>
+    </div>
+
+    <h2>My Portfolio</h2>
+
+    <p>Check out my Informatics 101 projects!</p>
+
+    <a href="mywork.html">Visit My Work Page</a>
+
+</body>
+</html>
